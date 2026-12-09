@@ -55,3 +55,5 @@ bounded HTTP read, the pace of the reads and the two-click acceptance come
 from the sibling integrations [gladys-iskra](https://github.com/LM1LC3N7/gladys-iskra)
 and [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor), same
 project, Apache-2.0.
+
+Pure Energie and its logo are trademarks of Pure Energie Levering B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pure Energie Levering B.V.

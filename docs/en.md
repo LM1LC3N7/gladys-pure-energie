@@ -90,3 +90,5 @@ old device keeps its history.
 
 Everything stays on your network. The integration only sends GET requests to
 the address you entered.
+
+Pure Energie and its logo are trademarks of Pure Energie Levering B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pure Energie Levering B.V.

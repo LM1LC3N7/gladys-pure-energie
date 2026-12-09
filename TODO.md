@@ -88,6 +88,7 @@
   at start or later (checked at every save), is never written over (status
   note).
 - **No custom User-Agent**, no imitation: Node's own fetch.
+- Logo (2026-12-09): official, from the schema.org logo of pure-energie.nl (resources/website/images/logo.svg, same drawing as the site header); no brand rules found, terms have no logo clause; owner Pure Energie Levering B.V. read as the contact entity in the privacy page (to confirm).
 
 ## Ideas
 

@@ -31,3 +31,5 @@ npm run format:check
 ```
 
 License: Apache-2.0 (see `LICENSE` and `THIRD_PARTY_NOTICES.md`).
+
+Pure Energie and its logo are trademarks of Pure Energie Levering B.V. This integration is unofficial and is not affiliated with, endorsed or sponsored by Pure Energie Levering B.V.

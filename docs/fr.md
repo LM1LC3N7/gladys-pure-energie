@@ -97,3 +97,5 @@ appareil garde son historique.
 
 Tout reste sur votre réseau. L'intégration n'envoie que des requêtes GET à
 l'adresse que vous avez saisie.
+
+Pure Energie et son logo sont des marques de Pure Energie Levering B.V. Cette intégration est non officielle, sans lien avec Pure Energie Levering B.V. ni approuvée par Pure Energie Levering B.V.
